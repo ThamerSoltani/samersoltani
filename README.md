@@ -1,4 +1,4 @@
-<div align="center">👋 Hi, I'm Samer Soltani
+<div align="center">👋 Hi, I'm Thamer Soltani
 
 🌿 Web Developer | Django
 
@@ -8,7 +8,7 @@
 
 👨‍💻 About Me
 
-I'm Samer, a self-taught backend developer from Iran 🇮🇷
+I'm Thamer, a self-taught backend developer from Iran 🇮🇷
 
 I enjoy building web applications with Python and Django.
 
@@ -52,7 +52,7 @@ My goal is to become a backend engineer, contribute to open source, teach what I
 
 📊 GitHub Stats
 
-<p align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=samersoltani&show_icons=true&theme=github_dark&hide_border=true"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samersoltani&layout=compact&theme=github_dark&hide_border=true"/></p><p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=samersoltani&theme=github-dark&hide_border=true"/></p>---
+<p align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Thamersoltani&show_icons=true&theme=github_dark&hide_border=true"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thamersoltani&layout=compact&theme=github_dark&hide_border=true"/></p><p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Thamersoltani&theme=github-dark&hide_border=true"/></p>---
 
 🌱 My 2026 Goals
 
